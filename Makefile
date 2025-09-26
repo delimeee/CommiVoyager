@@ -9,8 +9,8 @@ LIBFORMAT  = static_pic
 #
 #------------------------------------------------------------
 
-CPLEXDIR      = ../../ibm/cplex/
-CONCERTDIR    = ../../ibm/concert/
+CPLEXDIR      = ../../programs/cplex/cplex/
+CONCERTDIR    = ../../programs/cplex/concert/
 # ---------------------------------------------------------------------
 # Compiler selection 
 # ---------------------------------------------------------------------
@@ -51,7 +51,7 @@ SRC = ./src
 
 CCFLAGS = $(CCOPT) -I$(CPLEXINCDIR) -I$(CONCERTINCDIR) 
 
-all : elnet commi
+all : clean elnet commi fake
 
 clean : 
 	rm -f $(OBJ)/*
@@ -68,3 +68,14 @@ commi : commi.obj
 
 commi.obj : $(SRC)/commi.cpp
 	$(CCC) -c $(CCFLAGS) $(SRC)/commi.cpp -o $(OBJ)/commi.o
+
+fake : $(SRC)/fake_data_gen.cpp
+	$(CCC) $(SRC)/fake_data_gen.cpp -o $(BUILD)/fake
+
+graph : 
+	dot -Tpng graph.dot -o graph.png
+
+run :
+	./build/fake > ./Data/Cities.txt
+	./build/commi > runtime.log
+	dot -Tpng graph.dot -o graph.png

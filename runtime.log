@@ -1,0 +1,1176 @@
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Found incumbent of value 382.429940 after 0.00 sec. (0.10 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 60 rows, 870 columns, and 1740 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.10 ticks)
+Probing time = 0.00 sec. (2.30 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 60 rows, 870 columns, and 1740 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.37 ticks)
+Probing time = 0.00 sec. (2.30 ticks)
+Clique table members: 60.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.42 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          382.4299        0.0000           100.00%
+*     0+    0                          371.5009        0.0000           100.00%
+*     0+    0                          349.5381        0.0000           100.00%
+*     0+    0                          334.4671        0.0000           100.00%
+*     0+    0                          327.0568        0.0000           100.00%
+      0     0        cutoff            327.0568      327.0568       16    0.00%
+      0     0        cutoff            327.0568      327.0568       16    0.00%
+Elapsed time = 0.01 sec. (9.45 ticks, tree = 0.01 MB, solutions = 5)
+
+Root node processing (before b&c):
+  Real time             =    0.01 sec. (9.51 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.01 sec. (9.51 ticks)
+0->14
+14->0
+-------
+1->19
+19->7
+7->1
+-------
+2->12
+12->2
+-------
+3->23
+23->3
+-------
+4->11
+11->21
+21->4
+-------
+5->27
+27->13
+13->5
+-------
+6->22
+22->6
+-------
+8->16
+16->8
+-------
+9->17
+17->9
+-------
+10->29
+29->20
+20->10
+-------
+15->18
+18->15
+-------
+24->26
+26->24
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 72 rows, 870 columns, and 1768 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.49 ticks)
+Probing time = 0.00 sec. (2.32 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 72 rows, 870 columns, and 1768 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.65 ticks)
+Probing time = 0.00 sec. (2.32 ticks)
+Clique table members: 68.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.62 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1575.8237        0.0000           100.00%
+*     0+    0                         1503.5677        0.0000           100.00%
+*     0+    0                         1428.6274        0.0000           100.00%
+*     0+    0                         1332.3894        0.0000           100.00%
+*     0+    0                         1224.0364        0.0000           100.00%
+*     0+    0                         1168.3349        0.0000           100.00%
+*     0+    0                         1121.5701        0.0000           100.00%
+*     0+    0                         1093.4890        0.0000           100.00%
+*     0+    0                         1046.7241        0.0000           100.00%
+      0     0      398.5770    48     1046.7241      398.5770       45   61.92%
+*     0+    0                          596.5174      398.5770            33.18%
+      0     0      399.3225    40      596.5174      Cuts: 14       53   33.06%
+*     0+    0                          433.0118      399.3225             7.78%
+*     0     0      integral     0      399.6935       Cuts: 8       54    0.00%
+*     0+    0                          399.6935      399.6935             0.00%
+      0     0        cutoff            399.6935                     54    0.00%
+Elapsed time = 0.05 sec. (17.87 ticks, tree = 0.01 MB, solutions = 14)
+
+Zero-half cuts applied:  8
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (17.98 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (17.98 ticks)
+0->22
+22->14
+14->0
+-------
+1->7
+7->19
+19->1
+-------
+2->8
+8->6
+6->15
+15->18
+18->3
+3->23
+23->26
+26->24
+24->21
+21->11
+11->4
+4->12
+12->2
+-------
+5->13
+13->27
+27->5
+-------
+9->17
+17->16
+16->9
+-------
+10->20
+20->29
+29->10
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 78 rows, 870 columns, and 1796 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.50 ticks)
+Probing time = 0.00 sec. (2.34 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 78 rows, 870 columns, and 1796 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.65 ticks)
+Probing time = 0.00 sec. (2.34 ticks)
+Clique table members: 68.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.64 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1384.6900        0.0000           100.00%
+*     0+    0                         1314.8299        0.0000           100.00%
+*     0+    0                         1275.4227        0.0000           100.00%
+*     0+    0                         1256.1216        0.0000           100.00%
+*     0+    0                         1232.4513        0.0000           100.00%
+*     0+    0                         1220.0681        0.0000           100.00%
+*     0+    0                         1191.1527        0.0000           100.00%
+*     0+    0                         1155.1285        0.0000           100.00%
+*     0+    0                         1141.3129        0.0000           100.00%
+      0     0      398.5770    58     1141.3129      398.5770       46   65.08%
+*     0+    0                          604.7520      398.5770            34.09%
+      0     0      405.4086    51      604.7520      Cuts: 19       57   32.96%
+*     0+    0                          520.2625      405.4086            22.08%
+      0     0      413.4657    42      520.2625      Cuts: 13       67   20.53%
+*     0+    0                          485.3352      413.4657            14.81%
+      0     0      413.8777    37      485.3352   ZeroHalf: 3       72   14.72%
+*     0+    0                          448.2214      413.8777             7.66%
+*     0+    0                          422.4568      413.8777             2.03%
+
+Implied bound cuts applied:  2
+Zero-half cuts applied:  10
+Gomory fractional cuts applied:  4
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (25.51 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (25.51 ticks)
+0->14
+14->6
+6->22
+22->0
+-------
+1->19
+19->1
+-------
+2->8
+8->20
+20->29
+29->10
+10->12
+12->2
+-------
+3->23
+23->15
+15->18
+18->3
+-------
+4->11
+11->4
+-------
+5->13
+13->5
+-------
+7->27
+27->7
+-------
+9->16
+16->17
+17->9
+-------
+21->26
+26->24
+24->21
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 87 rows, 870 columns, and 1824 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.51 ticks)
+Probing time = 0.00 sec. (2.35 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 87 rows, 870 columns, and 1824 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.67 ticks)
+Probing time = 0.00 sec. (2.35 ticks)
+Clique table members: 72.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.62 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1384.6900        0.0000           100.00%
+*     0+    0                         1314.8299        0.0000           100.00%
+*     0+    0                         1275.4227        0.0000           100.00%
+*     0+    0                         1256.1216        0.0000           100.00%
+*     0+    0                         1232.4513        0.0000           100.00%
+*     0+    0                         1220.0681        0.0000           100.00%
+*     0+    0                         1191.1527        0.0000           100.00%
+*     0+    0                         1155.1285        0.0000           100.00%
+*     0+    0                         1141.3129        0.0000           100.00%
+      0     0      398.5770    59     1141.3129      398.5770       44   65.08%
+*     0+    0                          601.7611      398.5770            33.76%
+      0     0      434.7426    68      601.7611      Cuts: 29       66   27.75%
+*     0+    0                          536.5283      434.7426            18.97%
+      0     0      458.5892    51      536.5283      Cuts: 28       79   14.53%
+*     0+    0                          528.2811      458.5892            13.19%
+      0     0      458.7052    66      528.2811      Cuts: 10       84   13.17%
+*     0+    0                          528.1031      458.7052            13.14%
+      0     0      459.3294    66      528.1031       Cuts: 7       86   13.02%
+      0     0      459.6194    54      528.1031   ZeroHalf: 5       89   12.97%
+Detecting symmetries...
+      0     0      459.6194    52      528.1031   ZeroHalf: 4       91   12.97%
+      0     0      460.0346    63      528.1031   ZeroHalf: 2       96   12.89%
+      0     0      463.1605    64      528.1031   ZeroHalf: 2      113   12.30%
+      0     0      463.1605    65      528.1031       Cuts: 5      116   12.30%
+*     0+    0                          479.3066      463.1605             3.37%
+*     0+    0                          466.2736      463.1605             0.67%
+*     0+    0                          464.4017      463.1605             0.27%
+      0     0        cutoff            464.4017      464.4017      116    0.00%
+Elapsed time = 0.05 sec. (53.22 ticks, tree = 0.01 MB, solutions = 17)
+
+Implied bound cuts applied:  5
+Zero-half cuts applied:  25
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (53.37 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (53.37 ticks)
+0->14
+14->22
+22->0
+-------
+1->19
+19->7
+7->27
+27->5
+5->13
+13->29
+29->10
+10->20
+20->16
+16->9
+9->17
+17->1
+-------
+2->12
+12->4
+4->11
+11->21
+21->24
+24->26
+26->23
+23->3
+3->18
+18->15
+15->6
+6->8
+8->2
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 90 rows, 870 columns, and 1852 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.52 ticks)
+Probing time = 0.00 sec. (2.36 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 90 rows, 870 columns, and 1852 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.67 ticks)
+Probing time = 0.00 sec. (2.36 ticks)
+Clique table members: 72.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.66 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1569.7722        0.0000           100.00%
+*     0+    0                         1495.0534        0.0000           100.00%
+*     0+    0                         1474.9758        0.0000           100.00%
+*     0+    0                         1455.5104        0.0000           100.00%
+*     0+    0                         1383.5442        0.0000           100.00%
+*     0+    0                         1366.2255        0.0000           100.00%
+*     0+    0                         1295.3448        0.0000           100.00%
+*     0+    0                         1255.2289        0.0000           100.00%
+*     0+    0                         1238.4407        0.0000           100.00%
+      0     0      398.5770    58     1238.4407      398.5770       47   67.82%
+*     0+    0                          610.3994      398.5770            34.70%
+      0     0      433.6803    70      610.3994      Cuts: 24       77   28.95%
+*     0+    0                          554.3426      433.6803            21.77%
+      0     0      458.0214    63      554.3426      Cuts: 21      109   17.38%
+      0     0      459.0212    59      554.3426       Cuts: 6      118   17.20%
+      0     0      460.1181    53      554.3426      Cuts: 12      125   17.00%
+      0     0      460.7296    67      554.3426       Cuts: 9      133   16.89%
+Detecting symmetries...
+      0     0      460.9744    63      554.3426       Cuts: 5      142   16.84%
+      0     0      461.6027    65      554.3426      Cuts: 20      148   16.73%
+*     0+    0                          543.7444      461.6027            15.11%
+      0     0      462.4376    71      543.7444       Cuts: 6      159   14.95%
+*     0+    0                          542.4412      462.4376            14.75%
+      0     0      462.7310    56      542.4412       Cuts: 9      165   14.69%
+*     0+    0                          503.8677      462.7310             8.16%
+*     0+    0                          494.2675      462.7310             6.38%
+*     0+    0                          466.2736      462.7310             0.76%
+      0     0        cutoff            466.2736      466.2736      165    0.00%
+Elapsed time = 0.05 sec. (48.85 ticks, tree = 0.01 MB, solutions = 17)
+
+Implied bound cuts applied:  5
+Zero-half cuts applied:  25
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (48.98 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (48.98 ticks)
+0->22
+22->6
+6->14
+14->0
+-------
+1->19
+19->7
+7->27
+27->1
+-------
+2->12
+12->4
+4->11
+11->21
+21->24
+24->26
+26->23
+23->3
+3->18
+18->15
+15->2
+-------
+5->13
+13->29
+29->5
+-------
+8->17
+17->9
+9->16
+16->8
+-------
+10->20
+20->10
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 96 rows, 870 columns, and 1880 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.53 ticks)
+Probing time = 0.00 sec. (2.37 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 96 rows, 870 columns, and 1880 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.69 ticks)
+Probing time = 0.00 sec. (2.37 ticks)
+Clique table members: 73.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.64 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1594.5686        0.0000           100.00%
+*     0+    0                         1484.9964        0.0000           100.00%
+*     0+    0                         1450.0831        0.0000           100.00%
+*     0+    0                         1416.6329        0.0000           100.00%
+*     0+    0                         1399.8447        0.0000           100.00%
+*     0+    0                         1297.8126        0.0000           100.00%
+*     0+    0                         1230.3112        0.0000           100.00%
+*     0+    0                         1213.5230        0.0000           100.00%
+*     0+    0                         1149.5955        0.0000           100.00%
+      0     0      398.5770    59     1149.5955      398.5770       45   65.33%
+*     0+    0                          595.2894      398.5770            33.04%
+      0     0      438.8542    72      595.2894      Cuts: 34       77   26.28%
+*     0+    0                          529.7132      438.8542            17.15%
+      0     0      461.5187    63      529.7132      Cuts: 21       94   12.87%
+      0     0      462.0069    70      529.7132       Cuts: 6      106   12.78%
+*     0+    0                          510.6794      462.0069             9.53%
+      0     0      465.1487    58      510.6794      Cuts: 16      124    8.92%
+      0     0      465.2775    58      510.6794       Cuts: 8      127    8.89%
+Detecting symmetries...
+      0     0      465.4322    63      510.6794  ZeroHalf: 13      140    8.86%
+*     0+    0                          504.0715      465.4322             7.67%
+*     0+    0                          466.7842      465.4322             0.29%
+      0     0        cutoff            466.7842      466.7842      140    0.00%
+Elapsed time = 0.04 sec. (44.33 ticks, tree = 0.01 MB, solutions = 15)
+
+Implied bound cuts applied:  8
+Zero-half cuts applied:  25
+Lift and project cuts applied:  4
+Gomory fractional cuts applied:  4
+
+Root node processing (before b&c):
+  Real time             =    0.04 sec. (44.44 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.04 sec. (44.44 ticks)
+0->14
+14->22
+22->6
+6->0
+-------
+1->17
+17->9
+9->16
+16->20
+20->10
+10->29
+29->13
+13->5
+5->27
+27->7
+7->19
+19->1
+-------
+2->8
+8->2
+-------
+3->18
+18->15
+15->23
+23->3
+-------
+4->11
+11->12
+12->4
+-------
+21->24
+24->26
+26->21
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 102 rows, 870 columns, and 1908 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.54 ticks)
+Probing time = 0.00 sec. (2.38 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 102 rows, 870 columns, and 1908 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.70 ticks)
+Probing time = 0.00 sec. (2.38 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.66 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1384.6900        0.0000           100.00%
+*     0+    0                         1314.8299        0.0000           100.00%
+*     0+    0                         1275.4227        0.0000           100.00%
+*     0+    0                         1256.1216        0.0000           100.00%
+*     0+    0                         1232.4513        0.0000           100.00%
+*     0+    0                         1220.0681        0.0000           100.00%
+*     0+    0                         1191.1527        0.0000           100.00%
+*     0+    0                         1155.1285        0.0000           100.00%
+*     0+    0                         1141.3129        0.0000           100.00%
+      0     0      398.5770    59     1141.3129      398.5770       45   65.08%
+*     0+    0                          557.1244      398.5770            28.46%
+      0     0      438.8642    73      557.1244      Cuts: 32       77   21.23%
+      0     0      463.1857    64      557.1244      Cuts: 25       92   16.86%
+      0     0      464.7855    66      557.1244      Cuts: 11      109   16.57%
+*     0+    0                          490.6345      464.7855             5.27%
+*     0+    0                          483.8972      464.7855             3.95%
+*     0+    0                          467.3766      464.7855             0.55%
+
+Implied bound cuts applied:  10
+Zero-half cuts applied:  14
+Lift and project cuts applied:  5
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.04 sec. (35.79 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.04 sec. (35.79 ticks)
+0->6
+6->22
+22->14
+14->0
+-------
+1->19
+19->7
+7->27
+27->5
+5->13
+13->29
+29->20
+20->10
+10->12
+12->2
+2->8
+8->16
+16->9
+9->17
+17->1
+-------
+3->18
+18->15
+15->4
+4->11
+11->21
+21->24
+24->26
+26->23
+23->3
+-------
+25->28
+28->25
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 105 rows, 870 columns, and 1936 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.55 ticks)
+Probing time = 0.00 sec. (2.38 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 105 rows, 870 columns, and 1936 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.71 ticks)
+Probing time = 0.00 sec. (2.38 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.66 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1548.8724        0.0000           100.00%
+*     0+    0                         1384.6900        0.0000           100.00%
+*     0+    0                         1314.8299        0.0000           100.00%
+*     0+    0                         1275.4227        0.0000           100.00%
+*     0+    0                         1256.1216        0.0000           100.00%
+*     0+    0                         1232.4513        0.0000           100.00%
+*     0+    0                         1220.0681        0.0000           100.00%
+*     0+    0                         1191.1527        0.0000           100.00%
+*     0+    0                         1155.1285        0.0000           100.00%
+      0     0      398.5770    59     1155.1285      398.5770       45   65.50%
+*     0+    0                          557.1244      398.5770            28.46%
+      0     0      438.8642    73      557.1244      Cuts: 32       77   21.23%
+      0     0      463.1857    64      557.1244      Cuts: 25       92   16.86%
+      0     0      464.7855    66      557.1244      Cuts: 12      109   16.57%
+*     0+    0                          490.6345      464.7855             5.27%
+*     0+    0                          483.8972      464.7855             3.95%
+*     0+    0                          470.4302      464.7855             1.20%
+
+Implied bound cuts applied:  10
+Zero-half cuts applied:  14
+Lift and project cuts applied:  5
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (35.91 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (35.91 ticks)
+0->28
+28->25
+25->15
+15->18
+18->3
+3->23
+23->26
+26->24
+24->21
+21->11
+11->4
+4->12
+12->2
+2->8
+8->6
+6->22
+22->14
+14->0
+-------
+1->19
+19->17
+17->9
+9->16
+16->20
+20->10
+10->29
+29->13
+13->5
+5->27
+27->7
+7->1
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 106 rows, 870 columns, and 1954 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.55 ticks)
+Probing time = 0.00 sec. (2.40 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 106 rows, 870 columns, and 1954 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.69 ticks)
+Probing time = 0.00 sec. (2.40 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.67 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1647.2471        0.0000           100.00%
+*     0+    0                         1553.5237        0.0000           100.00%
+*     0+    0                         1518.2604        0.0000           100.00%
+*     0+    0                         1473.3282        0.0000           100.00%
+*     0+    0                         1444.6347        0.0000           100.00%
+*     0+    0                         1426.5042        0.0000           100.00%
+*     0+    0                         1365.5722        0.0000           100.00%
+*     0+    0                         1306.8007        0.0000           100.00%
+*     0+    0                         1139.0184        0.0000           100.00%
+      0     0      398.5770    59     1139.0184      398.5770       45   65.01%
+*     0+    0                          557.1244      398.5770            28.46%
+      0     0      438.8642    73      557.1244      Cuts: 32       77   21.23%
+      0     0      463.1857    64      557.1244      Cuts: 25       92   16.86%
+      0     0      464.7855    66      557.1244      Cuts: 12      109   16.57%
+*     0+    0                          490.6345      464.7855             5.27%
+*     0+    0                          483.8972      464.7855             3.95%
+*     0+    0                          470.4302      464.7855             1.20%
+
+Implied bound cuts applied:  10
+Zero-half cuts applied:  14
+Lift and project cuts applied:  5
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.06 sec. (35.96 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (35.96 ticks)
+0->14
+14->22
+22->6
+6->8
+8->2
+2->12
+12->4
+4->11
+11->21
+21->24
+24->26
+26->23
+23->3
+3->18
+18->15
+15->25
+25->28
+28->0
+-------
+1->19
+19->17
+17->9
+9->16
+16->20
+20->10
+10->29
+29->13
+13->5
+5->27
+27->7
+7->1
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 107 rows, 870 columns, and 1972 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.56 ticks)
+Probing time = 0.00 sec. (2.42 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 107 rows, 870 columns, and 1972 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.73 ticks)
+Probing time = 0.00 sec. (2.42 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.67 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1384.6900        0.0000           100.00%
+*     0+    0                         1314.8299        0.0000           100.00%
+*     0+    0                         1275.4227        0.0000           100.00%
+*     0+    0                         1256.1216        0.0000           100.00%
+*     0+    0                         1232.4513        0.0000           100.00%
+*     0+    0                         1220.0681        0.0000           100.00%
+*     0+    0                         1191.1527        0.0000           100.00%
+*     0+    0                         1155.1285        0.0000           100.00%
+*     0+    0                         1141.3129        0.0000           100.00%
+      0     0      398.5770    59     1141.3129      398.5770       45   65.08%
+*     0+    0                          557.1244      398.5770            28.46%
+      0     0      438.8642    73      557.1244      Cuts: 32       77   21.23%
+      0     0      463.1857    64      557.1244      Cuts: 25       92   16.86%
+      0     0      464.7855    66      557.1244      Cuts: 11      109   16.57%
+*     0+    0                          490.6345      464.7855             5.27%
+*     0+    0                          483.8972      464.7855             3.95%
+*     0+    0                          472.4051      464.7855             1.61%
+Detecting symmetries...
+
+Implied bound cuts applied:  10
+Zero-half cuts applied:  14
+Lift and project cuts applied:  5
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (37.99 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (37.99 ticks)
+0->28
+28->25
+25->15
+15->18
+18->3
+3->23
+23->26
+26->24
+24->21
+21->4
+4->11
+11->12
+12->2
+2->8
+8->6
+6->22
+22->14
+14->0
+-------
+1->19
+19->17
+17->9
+9->16
+16->20
+20->10
+10->29
+29->13
+13->5
+5->27
+27->7
+7->1
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 108 rows, 870 columns, and 1990 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.57 ticks)
+Probing time = 0.00 sec. (2.43 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 108 rows, 870 columns, and 1990 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.71 ticks)
+Probing time = 0.00 sec. (2.43 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.68 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1616.2151        0.0000           100.00%
+*     0+    0                         1570.5851        0.0000           100.00%
+*     0+    0                         1484.8638        0.0000           100.00%
+*     0+    0                         1428.6165        0.0000           100.00%
+*     0+    0                         1355.2568        0.0000           100.00%
+*     0+    0                         1288.2869        0.0000           100.00%
+*     0+    0                         1264.9633        0.0000           100.00%
+*     0+    0                         1245.6411        0.0000           100.00%
+*     0+    0                         1230.1383        0.0000           100.00%
+      0     0      398.5770    59     1230.1383      398.5770       45   67.60%
+*     0+    0                          557.1244      398.5770            28.46%
+      0     0      438.8642    73      557.1244      Cuts: 32       77   21.23%
+      0     0      463.1857    64      557.1244      Cuts: 25       92   16.86%
+      0     0      464.7855    66      557.1244      Cuts: 12      109   16.57%
+*     0+    0                          480.9870      464.7855             3.37%
+*     0+    0                          474.5281      464.7855             2.05%
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 0 rows and 657 columns.
+Reduced MIP has 108 rows, 213 columns, and 676 nonzeros.
+Reduced MIP has 213 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.59 ticks)
+Probing time = 0.00 sec. (0.32 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 108 rows, 213 columns, and 676 nonzeros.
+Reduced MIP has 213 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.45 ticks)
+Represolve time = 0.00 sec. (3.00 ticks)
+Probing time = 0.00 sec. (0.32 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (1.35 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          474.5281      464.7855             2.05%
+      0     0      464.7855    69      474.5281      464.7855      226    2.05%
+      0     0      466.5221    64      474.5281      Cuts: 23      244    1.69%
+      0     0      467.1354    54      474.5281      Cuts: 18      259    1.56%
+      0     0      467.1957    58      474.5281      Cuts: 14      263    1.55%
+      0     0      467.4630    67      474.5281   ZeroHalf: 7      268    1.49%
+      0     0      467.5422    67      474.5281       Cuts: 7      271    1.47%
+Detecting symmetries...
+      0     0      467.7077    46      474.5281   ZeroHalf: 5      275    1.44%
+      0     0      467.7077    66      474.5281       Cuts: 5      279    1.44%
+      0     0      467.8363    77      474.5281   ZeroHalf: 7      288    1.41%
+      0     0      468.1219    70      474.5281   ZeroHalf: 8      298    1.35%
+      0     0      468.1586    72      474.5281      Cuts: 11      313    1.34%
+*     0+    0                          472.4051      468.1586             0.90%
+
+Implied bound cuts applied:  6
+Zero-half cuts applied:  21
+Lift and project cuts applied:  4
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =    0.10 sec. (77.47 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.10 sec. (77.47 ticks)
+0->14
+14->22
+22->6
+6->8
+8->2
+2->12
+12->11
+11->4
+4->21
+21->24
+24->26
+26->23
+23->3
+3->18
+18->15
+15->25
+25->28
+28->0
+-------
+1->7
+7->27
+27->5
+5->13
+13->29
+29->10
+10->20
+20->16
+16->9
+9->17
+17->19
+19->1
+-------
+Version identifier: 22.1.2.0 | 2024-12-10 | f4cec290b
+Found incumbent of value 1714.598962 after 0.00 sec. (0.07 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 30 columns.
+Reduced MIP has 109 rows, 870 columns, and 2008 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.57 ticks)
+Probing time = 0.00 sec. (2.45 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 109 rows, 870 columns, and 2008 nonzeros.
+Reduced MIP has 870 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.74 ticks)
+Probing time = 0.00 sec. (2.45 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (0.68 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1714.5990        0.0000           100.00%
+*     0+    0                         1469.1702        0.0000           100.00%
+*     0+    0                         1427.5283        0.0000           100.00%
+*     0+    0                         1375.0895        0.0000           100.00%
+*     0+    0                         1185.8444        0.0000           100.00%
+*     0+    0                         1173.5561        0.0000           100.00%
+*     0+    0                         1143.7331        0.0000           100.00%
+*     0+    0                         1052.6799        0.0000           100.00%
+*     0+    0                         1037.0224        0.0000           100.00%
+      0     0      398.5770    59     1037.0224      398.5770       45   61.57%
+*     0+    0                          557.1244      398.5770            28.46%
+      0     0      438.8642    73      557.1244      Cuts: 32       77   21.23%
+      0     0      463.1857    64      557.1244      Cuts: 26       92   16.86%
+      0     0      464.7855    66      557.1244      Cuts: 10      110   16.57%
+*     0+    0                          480.9870      464.7855             3.37%
+*     0+    0                          474.6835      464.7855             2.09%
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 0 rows and 657 columns.
+Reduced MIP has 109 rows, 213 columns, and 694 nonzeros.
+Reduced MIP has 213 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.60 ticks)
+Probing time = 0.00 sec. (0.33 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 109 rows, 213 columns, and 694 nonzeros.
+Reduced MIP has 213 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.47 ticks)
+Represolve time = 0.00 sec. (3.05 ticks)
+Probing time = 0.00 sec. (0.33 ticks)
+Clique table members: 74.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 12 threads.
+Root relaxation solution time = 0.00 sec. (1.12 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          474.6835      464.7855             2.09%
+      0     0      464.7855    68      474.6835      464.7855      216    2.09%
+      0     0      466.6453    61      474.6835      Cuts: 26      227    1.69%
+      0     0      466.7659    64      474.6835      Cuts: 26      232    1.67%
+      0     0      467.0845    71      474.6835      Cuts: 11      248    1.60%
+      0     0      467.4090    46      474.6835       Cuts: 8      262    1.53%
+      0     0      467.4368    46      474.6835       Cuts: 9      264    1.53%
+Detecting symmetries...
+      0     0      467.4914    45      474.6835   ZeroHalf: 8      269    1.52%
+      0     0      467.6846    48      474.6835   ZeroHalf: 4      273    1.47%
+      0     0      467.6979    59      474.6835   ZeroHalf: 2      278    1.47%
+      0     0      467.7401    54      474.6835   ZeroHalf: 2      283    1.46%
+      0     0      468.1594    44      474.6835       Cuts: 5      296    1.37%
+      0     0      468.2453    66      474.6835      Cuts: 11      300    1.36%
+      0     0      468.3692    46      474.6835       Cuts: 5      307    1.33%
+      0     0      468.3702    63      474.6835   ZeroHalf: 2      309    1.33%
+      0     0        cutoff            474.6835      474.6835      309    0.00%
+Elapsed time = 0.15 sec. (71.33 ticks, tree = 0.01 MB, solutions = 12)
+
+Implied bound cuts applied:  7
+Zero-half cuts applied:  17
+Lift and project cuts applied:  3
+Gomory fractional cuts applied:  6
+
+Root node processing (before b&c):
+  Real time             =    0.15 sec. (71.43 ticks)
+Parallel b&c, 12 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.15 sec. (71.43 ticks)
+0->14
+14->22
+22->6
+6->8
+8->16
+16->9
+9->17
+17->1
+1->19
+19->7
+7->27
+27->5
+5->13
+13->29
+29->20
+20->10
+10->2
+2->12
+12->4
+4->11
+11->21
+21->24
+24->26
+26->23
+23->3
+3->18
+18->15
+15->25
+25->28
+28->0
+-------
+Оптимальный ответ: 474.683
